@@ -76,6 +76,22 @@ npm run configure
 Node.js 18 ou version ultérieure est requis. L'application n'écoute que sur
 `127.0.0.1`.
 
+## Contribuer ou signaler un problème
+
+Ce projet indépendant est maintenu par Thanh Chau et publié sous licence MIT.
+Le configurateur local est le point de départ. L’éclairage des touches Agent
+est facultatif et expérimental. Consultez la [matrice de compatibilité](docs/fr/compatibility.md)
+avant d’importer un profil généré.
+
+- **Signaler un bug ou proposer un profil :** suivez le [guide de contribution](CONTRIBUTING.fr.md).
+  Indiquez les versions de macOS, d’Input et du firmware, ainsi que les étapes
+  pour reproduire le problème. Ne joignez ni export Input personnel ni journal de session.
+- **Vérifier une modification :** lancez `npm ci`, `npm run validate` et
+  `npm run check`. Les tests automatiques ne remplacent pas la
+  [vérification sur le clavier](docs/fr/hardware-validation.md).
+- **Signaler un problème de sécurité :** suivez la [politique de sécurité](SECURITY.fr.md)
+  sans publier de détails sensibles.
+
 ## Éclairage des touches Agent — expérimental
 
 Tout ce qui précède est le projet. Cette partie-ci est une expérience posée
