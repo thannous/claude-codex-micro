@@ -73,6 +73,21 @@ npm run configure
 
 Node.js 18 or newer is required. The app binds only to `127.0.0.1`.
 
+## Contribute or report a problem
+
+This is an independent, MIT-licensed project maintained by Thanh Chau. The
+local configurator is the starting point; Agent key lighting is optional and
+experimental. See the [compatibility matrix](docs/compatibility.md) before
+importing a generated profile.
+
+- **Report a bug or propose a preset:** follow [the contribution guide](CONTRIBUTING.md).
+  Include the versions of macOS, Input and the keyboard firmware, plus steps to
+  reproduce. Do not attach a personal Input export or session log.
+- **Check a change:** run `npm ci`, `npm run validate` and `npm run check`.
+  Automated tests do not replace the [physical keyboard checklist](docs/hardware-validation.md).
+- **Report a security issue:** follow the [security policy](SECURITY.md) without
+  posting sensitive details publicly.
+
 ## Agent key lighting — experimental
 
 Everything above is the project. This part is an experiment on top of it: the
